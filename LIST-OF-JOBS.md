@@ -1,5 +1,5 @@
 # 개요
-THIS PAGE HAS WROTTEN BY KOREAN LANGUAGE.
+THIS PAGE HAS WROTTEN IN KOREAN LANGUAGE.
 
 # 시민 진영
 <details><summary>시민</summary>

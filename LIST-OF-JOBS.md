@@ -44,7 +44,7 @@ THIS PAGE HAS WROTTEN IN KOREAN LANGUAGE.
 </details>
 <details><summary>테러범</summary>
 
-    테러범은 5인 이상 집함금지에 따른 잦은 혼밥이 급격히 의기소침해졌습니다
+    테러범은 5인 이상 집함금지에 따른 잦은 혼밥으로 급격히 의기소침해졌습니다
 * [물귀신]재판장에 오른 경우, 다른 참가자 1명을 지목하고 사형되면 같이 처형하기
 </details>
 <details><summary>간호사</summary>
